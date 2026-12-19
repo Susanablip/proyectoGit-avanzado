@@ -1,0 +1,5 @@
+Mejora de documentación del proyecto
+Se ha ampliado la documentación para explicar con mayor claridad las mejoras realizadas en el proyecto y facilitar su comprensión por parte de todos los colaboradores.
+La finalidad de esta mejora es ofrecer información más completa sobre los cambios incorporados, describiendo su utilidad y su relación con los objetivos del proyecto.
+Esta documentación permite conocer mejor el trabajo realizado, facilita las futuras revisiones y ayuda a mantener una comunicación clara entre los participantes.
+La mejora contribuye a que el proyecto esté mejor organizado y sea más sencillo de mantener y actualizar.
